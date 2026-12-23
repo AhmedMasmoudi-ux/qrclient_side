@@ -1,0 +1,26 @@
+{
+  "name": "sellami-menu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:browser": "node scripts/verify-browser.mjs",
+    "dev": "nodemon serveur.js",
+    "start": "node serveur.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.95.3",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "helmet": "^8.0.0",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.5.11",
+    "nodemon": "^3.1.11"
+  }
+}
